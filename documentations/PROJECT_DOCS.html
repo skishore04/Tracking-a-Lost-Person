@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>skishore04/Tracking-a-Lost-Person — Project Documentation</title>
+    <style>
+      :root {
+        --bg: #f8fafc;
+        --surface: #ffffff;
+        --border: #e2e8f0;
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #4f46e5;
+        --code-bg: #0f172a;
+        --code-text: #e2e8f0;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        padding: 32px 16px;
+        background: var(--bg);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+        line-height: 1.65;
+      }
+      .container {
+        max-width: 920px;
+        margin: 0 auto;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 40px 44px;
+        box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+      }
+      .meta-bar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 18px;
+        align-items: center;
+        padding-bottom: 18px;
+        margin-bottom: 26px;
+        border-bottom: 1px solid var(--border);
+        font-size: 12px;
+        color: var(--muted);
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+      .meta-pill {
+        background: #eef2ff;
+        color: var(--accent);
+        border: 1px solid #c7d2fe;
+        padding: 3px 9px;
+        border-radius: 9999px;
+        font-weight: 600;
+      }
+      h1, h2, h3, h4 { color: #09090b; line-height: 1.3; margin-top: 1.6em; margin-bottom: 0.6em; }
+      h1 { font-size: 2rem; margin-top: 0; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
+      h2 { font-size: 1.35rem; }
+      h3 { font-size: 1.1rem; }
+      p { margin: 0.85em 0; color: #1e293b; }
+      a { color: var(--accent); text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      ul, ol { padding-left: 1.5rem; margin: 0.8em 0; }
+      li { margin: 0.35em 0; color: #1e293b; }
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 0.875em;
+        background: #f1f5f9;
+        color: #3730a3;
+        padding: 2px 6px;
+        border-radius: 6px;
+      }
+      .code-block {
+        margin: 1.2em 0;
+        border-radius: 12px;
+        overflow: hidden;
+        background: var(--code-bg);
+        border: 1px solid #1e293b;
+      }
+      .code-lang {
+        padding: 6px 14px;
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: #94a3b8;
+        background: #1e293b;
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      }
+      .code-block pre {
+        margin: 0;
+        padding: 14px 16px;
+        overflow-x: auto;
+        color: var(--code-text);
+        font-size: 13px;
+        line-height: 1.55;
+      }
+      .code-block code {
+        background: transparent;
+        color: inherit;
+        padding: 0;
+      }
+      blockquote {
+        margin: 1em 0;
+        padding: 10px 16px;
+        border-left: 3px solid var(--accent);
+        background: #f8fafc;
+        color: var(--muted);
+        border-radius: 0 8px 8px 0;
+      }
+      .table-wrap { overflow-x: auto; margin: 1.2em 0; }
+      table { width: 100%; border-collapse: collapse; font-size: 14px; }
+      th, td { border: 1px solid var(--border); padding: 9px 12px; text-align: left; }
+      th { background: #f8fafc; font-weight: 600; }
+      hr { border: 0; border-top: 1px solid var(--border); margin: 2em 0; }
+      @media print {
+        body { background: #ffffff; padding: 0; }
+        .container { border: none; box-shadow: none; padding: 0; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <div class="meta-bar">
+        <span class="meta-pill">DocSync AI</span>
+        <span>Repo: skishore04/Tracking-a-Lost-Person</span>
+        <span>Branch: master</span>
+        <span>Commit: 1d6ea6b</span>
+        <span>Source: documentations/PROJECT_DOCS.md</span>
+        <span>Generated: 2026-12-09T12:55:54.928Z</span>
+      </div>
+      <h1>Tracking-a-Lost-Person</h1>
+<p>!<a href="https://img.shields.io/badge/CompileSdk-33-blue" target="_blank" rel="noopener noreferrer">Android Compile SDK</a> !<a href="https://img.shields.io/badge/MinSdk-21-green" target="_blank" rel="noopener noreferrer">Min SDK</a> !<a href="https://img.shields.io/badge/TargetSdk-33-orange" target="_blank" rel="noopener noreferrer">Target SDK</a> !<a href="https://img.shields.io/badge/Java-1.8-red" target="_blank" rel="noopener noreferrer">Java</a></p>
+<h2>Executive Summary</h2>
+<p><strong>Tracking-a-Lost-Person</strong> is an Android mobile application designed to help locate missing persons by gathering and sharing their personal details, identifying characteristics, and photographs. The system bridges individuals and communities by offering reporting features for both lost and found individuals, backed by a MySQL database and PHP backend endpoints.</p>
+<hr />
+<h2>Key Features &amp; Tech Stack Table</h2>
+<p>| Layer | Technology | Purpose | |---|---|---| | <strong>Mobile UI / Framework</strong> | Android SDK (Java), AppCompat, Material Components | Native Android user interface and navigation | | <strong>Networking &amp; API</strong> | Retrofit 2, Gson Converter, Advanced-HttpURLConnection | RESTful HTTP requests and JSON response parsing | | <strong>Image Handling &amp; Cropping</strong> | Glide, Android Image Cropper, Dexter | Efficient image loading, caching, cropping, and runtime permission management | | <strong>File Uploads</strong> | Android Upload Service | Multipart file uploads for reporting person photos | | <strong>Backend Database</strong> | phpMyAdmin, MySQL, PHP scripts | Storing user accounts, lost person data, found person data, and uploaded media |</p>
+<hr />
+<h2>System Architecture</h2>
+<p>The project follows a standard Android application architecture utilizing Activities for screens and Retrofit clients for network communication:</p>
+<ul><li><strong><code>app/src/main/java/com/example/missingperson/</code></strong></li><li><strong>Activities (<code>MainActivity</code>, <code>Login</code>, <code>SignUp</code>, <code>SplashActivity</code>)</strong>: Core authentication flow and dashboard navigation.</li><li><strong>Reporting (<code>ReportLostPerson</code>, <code>ReportFoundPerson</code>)</strong>: Activities to capture details and images of lost or found individuals with external storage permissions (<code>Dexter</code>).</li><li><strong>Check &amp; Listing (<code>CheckLostPerson</code>, <code>CheckFoundPerson</code>)</strong>: Recycler views (<code>myadpater</code>, <code>myadpater1</code>) rendering fetched records via Retrofit.</li><li><strong>API Layer (<code>apicontroller</code>, <code>apicontroller1</code>, <code>apiset</code>, <code>apiset1</code>)</strong>: Retrofit service singletons pointing to the backend server endpoints.</li></ul>
+<hr />
+<h2>API Endpoints Reference Table</h2>
+<p>| Method | Route / Script | Description | Parameters / Auth | |---|---|---|---| | <code>POST</code> | <code>login.php</code> | Authenticates user login credentials | <code>username</code>, <code>password</code> | | <code>GET</code> | <code>lost_fetch.php</code> | Retrieves the list of reported lost persons | None | | <code>GET</code> | <code>found_fetch.php</code> | Retrieves the list of reported found persons | None | | <code>POST</code> | <code>foundreport.php</code> | Submits a found person report along with image upload | Multipart form-data (<code>add=333</code>, personal details, image file) |</p>
+<hr />
+<h2>Local Setup &amp; Environment Variables Guide</h2>
+<h3>Prerequisites</h3>
+<ul><li><strong>Android Studio</strong> (Flamingo or compatible version supporting SDK 33)</li><li><strong>Java Development Kit (JDK 1.8)</strong></li><li><strong>XAMPP / WAMP / Local PHP Server</strong> with MySQL &amp; <code>phpMyAdmin</code> hosting the <code>lostperson</code> backend API scripts.</li></ul>
+<h3>Installation Steps</h3>
+<ol><li><strong>Clone the Repository</strong>:</li></ol>
+<div class="code-block"><div class="code-lang">bash</div><pre><code class="language-bash">   git clone https://github.com/skishore04/Tracking-a-Lost-Person.git</code></pre></div>
+<ol><li><strong>Open in Android Studio</strong>:</li></ol>
+<ul><li>Launch Android Studio and select <strong>Open an Existing Project</strong>.</li><li>Navigate to the cloned <code>Tracking-a-Lost-Person</code> directory.</li></ul>
+<ol><li><strong>Configure Backend URL</strong>:</li></ol>
+<ul><li>Ensure your local backend server is running and accessible from your Android emulator or physical device.</li><li>Update the base URL constants in <code>apicontroller.java</code>, <code>apicontroller1.java</code>, <code>Login.java</code>, and <code>ReportFoundPerson.java</code> if your local IP address differs from <code>http://192.168.10.214/lostperson/</code>.</li></ul>
+<ol><li><strong>Build and Run</strong>:</li></ol>
+<ul><li>Sync Gradle dependencies.</li><li>Run the app on an Android Emulator (API 21+) or connect a physical Android device with USB debugging enabled.</li></ul>
+    </main>
+  </body>
+</html>
